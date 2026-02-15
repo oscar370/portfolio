@@ -16,7 +16,7 @@
 	<img src={project.image} alt="project" />
 	<Card.Header>
 		<Card.Title>
-			<div class="flex items-center justify-between">
+			<div class="flex items-center justify-between gap-1">
 				<span>{project.name}</span>
 
 				<div class="flex gap-1">

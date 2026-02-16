@@ -74,7 +74,7 @@ export const projects: Project[] = [
 	},
 	{
 		name: 'Pywalify',
-		description: 'Intefaz para generar paletas de colores usando Pywal',
+		description: 'Interfaz para generar paletas de colores usando Pywal',
 		image: pywalifyImg,
 		repo: 'https://github.com/oscar370/pywalify',
 		release: new Date(2025, 10, 7),

@@ -28,7 +28,7 @@ export const schoolProjects: Project[] = [
 			'Administrador de tareas y proyectos. Construido con MERN. Para pruebas, puedes usar las credenciales: "correo@correo.com", "12345678"',
 		image: uptaskImg,
 		repo: 'https://github.com/oscar370/uptaks_frontend',
-		demo: 'https://uptaks-frontend.vercel.app/',
+		demo: 'https://uptaks-frontend.vercel.app/auth/login',
 		release: new Date(2025, 11, 22),
 		badges: [TypeScriptIcon, ReactIcon, MongoDBIcon, ExpressIcon, MongooseIcon]
 	},

@@ -5,8 +5,10 @@ import jetcutImg from '$lib/assets/projects/jetcut.webp';
 import matudaImg from '$lib/assets/projects/matuda.webp';
 import mclimonImg from '$lib/assets/projects/mclimon.webp';
 import pywalifyImg from '$lib/assets/projects/pywalify.webp';
+import sigaImg from '$lib/assets/projects/siga.webp';
 import type { Project } from '$lib/types';
 import DexieIcon from '../components/DexieIcon.svelte';
+import DotNetIcon from '../components/DotNetIcon.svelte';
 import NextIcon from '../components/NextIcon.svelte';
 import PostgresIcon from '../components/PostgresIcon.svelte';
 import PrismaIcon from '../components/PrismaIcon.svelte';
@@ -79,5 +81,14 @@ export const projects: Project[] = [
 		repo: 'https://github.com/oscar370/pywalify',
 		release: new Date(2025, 10, 7),
 		badges: [RustIcon, TypeScriptIcon, TauriIcon, PythonIcon]
+	},
+	{
+		name: 'SIGA',
+		description: 'Un dashboard enfocado en la gestión de logística de almacenes',
+		image: sigaImg,
+		repo: 'https://github.com/oscar370/siga',
+		demo: 'https://siga-eta.vercel.app/auth/login',
+		release: new Date(2026, 4, 3),
+		badges: [TypeScriptIcon, NextIcon, DotNetIcon, PostgresIcon]
 	}
 ];

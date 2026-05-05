@@ -6,7 +6,8 @@
 <div class="flex-1">
 	<h1 class="text-2xl font-bold">Oscar Daniel Godinez Avalos</h1>
 	<p class="text-sm">
-		Desarrollador Web enfocado en arquitecturas eficientes con React, Next.js, Rust y Svelte
+		Desarrollador Web enfocado en arquitecturas eficientes con React, Next.js, .NET (EF), Rust y
+		Svelte
 	</p>
 
 	<div class="mt-1 space-x-1">

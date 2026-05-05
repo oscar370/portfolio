@@ -24,8 +24,7 @@ export const schoolProjects: Project[] = [
 	},
 	{
 		name: 'UpTasks',
-		description:
-			'Administrador de tareas y proyectos. Construido con MERN. Para pruebas, puedes usar las credenciales: "correo@correo.com", "12345678"',
+		description: 'Administrador de tareas y proyectos. Construido con MERN',
 		image: uptaskImg,
 		repo: 'https://github.com/oscar370/uptaks_frontend',
 		demo: 'https://uptaks-frontend.vercel.app/auth/login',

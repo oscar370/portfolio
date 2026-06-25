@@ -58,10 +58,10 @@
 							</div>
 							<p class="text-sm text-base-content/70">{project.description}</p>
 							<div class="card-actions justify-end">
-								<button class="btn btn-sm btn-neutral">
+								<a href={project.repo} class="btn btn-sm btn-neutral" target="_blank">
 									<Github />
 									<span>Repo</span>
-								</button>
+								</a>
 
 								{#if project.demo}
 									<a class="btn btn-sm btn-neutral" href={project.demo} target="_blank">

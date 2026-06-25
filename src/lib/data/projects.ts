@@ -14,6 +14,7 @@ import Prisma from "$lib/components/icons/Prisma.svelte";
 import Python from "$lib/components/icons/Python.svelte";
 import React from "$lib/components/icons/React.svelte";
 import Rust from "$lib/components/icons/Rust.svelte";
+import Solid from "$lib/components/icons/Solid.svelte";
 import Tauri from "$lib/components/icons/Tauri.svelte";
 import TypeScript from "$lib/components/icons/TypeScript.svelte";
 import { m } from "$lib/paraglide/messages";
@@ -69,7 +70,7 @@ export const projects = [
 		image: matudaImg,
 		repo: "https://github.com/oscar370/Matuda",
 		release: new Date(2025, 11, 5),
-		badges: [Rust, TypeScript, React, Tauri]
+		badges: [Rust, TypeScript, Solid, Tauri]
 	},
 	{
 		name: "Pywalify",

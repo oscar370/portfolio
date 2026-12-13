@@ -1,48 +1,36 @@
-# Portfolio
+# Astro + React + TypeScript + shadcn/ui
 
-## Tech Stack
+This is a template for a new Astro project with React, TypeScript, and shadcn/ui.
 
-- Svelte
-- Typescript
+## Adding components
 
-## Development
-
-### Prerequisites
-
-- [Node.js](https://nodejs.org/)
-- [pnpm](https://pnpm.io/)
-
-### Installation
-
-1. Clone the repository:
+To add components to your app, run the following command:
 
 ```bash
-git clone https://github.com/oscar370/portfolio.git
-cd portfolio
-
+npx shadcn@latest add button
 ```
 
-2. Install dependencies:
+This will place the ui components in the `src/components` directory.
 
-```bash
-pnpm install
+## Using components
 
+To use the components in your app, import them in an `.astro` file:
+
+```astro
+---
+import { Button } from "@/components/ui/button"
+---
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width" />
+    <title>Astro App</title>
+  </head>
+  <body>
+    <div class="grid h-screen place-items-center content-center">
+      <Button>Button</Button>
+    </div>
+  </body>
+</html>
 ```
-
-3. Start the development server:
-
-```bash
-pnpm dev
-
-```
-
-4. Build for production:
-
-```bash
-pnpm build
-
-```
-
-## License
-
-This project is licensed under the MIT License - see the LICENSE file for details.

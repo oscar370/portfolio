@@ -1,9 +1,6 @@
-# Package Managers
-package-lock.json
+node_modules/
+coverage/
+.pnpm-store/
 pnpm-lock.yaml
+package-lock.json
 yarn.lock
-bun.lock
-bun.lockb
-
-# Miscellaneous
-/static/

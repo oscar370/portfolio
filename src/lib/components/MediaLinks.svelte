@@ -1,4 +1,5 @@
 <script>
+  import Languages from "./Languages.svelte";
   import Github from "./icons/Github.svelte";
   import Linkedin from "./icons/Linkedin.svelte";
 </script>
@@ -20,4 +21,5 @@
   >
     <Linkedin />
   </a>
+  <Languages />
 </div>

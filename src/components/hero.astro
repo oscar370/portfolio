@@ -1,0 +1,14 @@
+---
+import { Image } from "astro:assets"
+import { StarsBackground } from "./animate-ui/backgrounds/stars"
+import profileImage from "@/lib/assets/profile-picture.webp"
+---
+
+<section class="relative min-h-svh overflow-hidden">
+  <div class="absolute h-full z-10 flex items-center justify-center w-full">
+    <div>
+      <Image class="rounded-full size-30" src={profileImage} alt="Profile" />
+    </div>
+  </div>
+  <StarsBackground client:load className="absolute inset-0" />
+</section>

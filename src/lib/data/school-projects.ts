@@ -34,7 +34,7 @@ export const schoolProjects = [
   },
   {
     name: m["admin_products.name"](),
-    description: m["admin_products.name"](),
+    description: m["admin_products.description"](),
     image: dashboardProductsImg,
     repo: "https://github.com/oscar370/rest_api_typescript_frontend",
     demo: "https://rest-api-typescript-frontend-hazel-six.vercel.app/",

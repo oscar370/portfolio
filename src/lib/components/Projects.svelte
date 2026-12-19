@@ -45,9 +45,9 @@
             </figure>
             <div class="card-body">
               <div class="card-title justify-between text-sm font-bold">
-                <span>{project.name}</span>
+                <span class="min-w-0 break-words">{project.name}</span>
 
-                <div class="flex gap-1">
+                <div class="flex flex-wrap gap-1">
                   {#each project.badges as badge, i (i)}
                     {@const Icon = badge}
                     <div class="size-5">

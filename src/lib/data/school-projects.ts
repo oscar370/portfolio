@@ -9,6 +9,7 @@ import Postgres from "$lib/components/icons/Postgre.svelte";
 import Prisma from "$lib/components/icons/Prisma.svelte";
 import React from "$lib/components/icons/React.svelte";
 import Sequelize from "$lib/components/icons/Sequelize.svelte";
+import Tailwind from "$lib/components/icons/Tailwind.svelte";
 import TypeScript from "$lib/components/icons/TypeScript.svelte";
 import { m } from "$lib/paraglide/messages";
 
@@ -20,7 +21,7 @@ export const schoolProjects = [
     repo: "https://github.com/oscar370/quiosco_next_app_router",
     demo: "https://quiosco-next-app-router-opal-beta.vercel.app",
     order: 1,
-    badges: [TypeScript, Next, Postgres, Prisma],
+    badges: [TypeScript, Next, Tailwind, Postgres, Prisma],
   },
   {
     name: "UpTasks",
@@ -29,7 +30,7 @@ export const schoolProjects = [
     repo: "https://github.com/oscar370/uptaks_frontend",
     demo: "https://uptaks-frontend.vercel.app/auth/login",
     order: 2,
-    badges: [TypeScript, React, MongoDB, Express, Mongoose],
+    badges: [TypeScript, React, Tailwind, MongoDB, Express, Mongoose],
   },
   {
     name: m["admin_products.name"](),
@@ -38,6 +39,6 @@ export const schoolProjects = [
     repo: "https://github.com/oscar370/rest_api_typescript_frontend",
     demo: "https://rest-api-typescript-frontend-hazel-six.vercel.app/",
     order: 3,
-    badges: [TypeScript, React, Postgres, Express, Sequelize],
+    badges: [TypeScript, React, Tailwind, Postgres, Express, Sequelize],
   },
 ];

@@ -6,6 +6,7 @@ import matudaImg from "$lib/assets/projects/matuda.webp";
 import mclimonImg from "$lib/assets/projects/mclimon.webp";
 import pywalifyImg from "$lib/assets/projects/pywalify.webp";
 import sigaImg from "$lib/assets/projects/siga.webp";
+import Astro from "$lib/components/icons/Astro.svelte";
 import Dexie from "$lib/components/icons/Dexie.svelte";
 import DotNet from "$lib/components/icons/DotNet.svelte";
 import Next from "$lib/components/icons/Nextjs.svelte";
@@ -14,7 +15,7 @@ import Prisma from "$lib/components/icons/Prisma.svelte";
 import Python from "$lib/components/icons/Python.svelte";
 import React from "$lib/components/icons/React.svelte";
 import Rust from "$lib/components/icons/Rust.svelte";
-import Solid from "$lib/components/icons/Solid.svelte";
+import Tailwind from "$lib/components/icons/Tailwind.svelte";
 import Tauri from "$lib/components/icons/Tauri.svelte";
 import TypeScript from "$lib/components/icons/TypeScript.svelte";
 import { m } from "$lib/paraglide/messages";
@@ -27,7 +28,7 @@ export const projects = [
     repo: "https://github.com/oscar370/siga",
     demo: "https://siga-eta.vercel.app/auth/login",
     order: 1,
-    badges: [TypeScript, Next, DotNet, Postgres],
+    badges: [TypeScript, Next, Tailwind, DotNet, Postgres],
   },
   {
     name: "Finzen",
@@ -36,7 +37,7 @@ export const projects = [
     repo: "https://github.com/oscar370/finzen",
     demo: "https://finzenapp.net/",
     order: 2,
-    badges: [TypeScript, React, Dexie],
+    badges: [TypeScript, React, Tailwind, Dexie],
   },
   {
     name: "Matuda",
@@ -44,7 +45,7 @@ export const projects = [
     image: matudaImg,
     repo: "https://github.com/oscar370/Matuda",
     order: 3,
-    badges: [Rust, TypeScript, Solid, Tauri],
+    badges: [Rust, TypeScript, React, Tailwind, Tauri],
   },
   {
     name: "Jetcut",
@@ -53,7 +54,7 @@ export const projects = [
     repo: "https://github.com/oscar370/jetcut",
     demo: "https://jetcut.vercel.app",
     order: 4,
-    badges: [TypeScript, Next, Postgres, Prisma],
+    badges: [TypeScript, Next, Tailwind, Postgres, Prisma],
   },
   {
     name: "MCLimón",
@@ -62,7 +63,7 @@ export const projects = [
     repo: "https://github.com/oscar370/mclimon",
     demo: "https://mclimon.com/",
     order: 5,
-    badges: [TypeScript, React],
+    badges: [TypeScript, Astro, React, Tailwind],
   },
   {
     name: "Adwaita Lib",
@@ -71,7 +72,7 @@ export const projects = [
     repo: "https://github.com/oscar370/adw-components-react",
     demo: "https://adw-components-react.netlify.app/",
     order: 6,
-    badges: [TypeScript, React],
+    badges: [TypeScript, React, Tailwind],
   },
   {
     name: "Focus Block",
@@ -79,7 +80,7 @@ export const projects = [
     image: focusBlockImg,
     repo: "https://github.com/oscar370/focus-block",
     order: 7,
-    badges: [TypeScript, React],
+    badges: [TypeScript, React, Tailwind],
   },
   {
     name: "Pywalify",

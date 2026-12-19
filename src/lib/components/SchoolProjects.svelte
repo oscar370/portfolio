@@ -5,9 +5,7 @@
   import { schoolProjects } from "../data/school-projects";
   import Github from "./icons/Github.svelte";
 
-  let projectsSorted = schoolProjects
-    .slice()
-    .sort((a, b) => b.release.getTime() - a.release.getTime());
+  let projectsSorted = schoolProjects.slice().sort((a, b) => a.order - b.order);
 </script>
 
 <section class="space-y-2">

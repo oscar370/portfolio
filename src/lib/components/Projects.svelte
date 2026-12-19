@@ -11,7 +11,7 @@
   let projectsSorted = $derived(
     projects
       .slice()
-      .sort((a, b) => b.release.getTime() - a.release.getTime())
+      .sort((a, b) => a.order - b.order)
       .slice(0, limit),
   );
 

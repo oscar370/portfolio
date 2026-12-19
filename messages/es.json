@@ -12,6 +12,7 @@
   "story_downloader": "Un script que permite descargar historias de Facebook e Instagram con un solo clic",
   "marble_shell": "Un binario que hace compatible Marble Shell con Matugen",
   "nixos": "Mi sistema del día a día",
+  "jackify_nix": "Jackify (instalador de modlists Wabbajack para Linux) empaquetado para NixOS desde el AppImage original",
   "title_nixos": "Configuración de NixOS",
   "tools": "Herramientas",
   "projects": "Proyectos",

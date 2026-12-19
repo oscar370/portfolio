@@ -23,4 +23,10 @@ export const tools = [
     repo: "https://github.com/oscar370/nixos",
     badges: [NixOs],
   },
+  {
+    name: "Jackify Nix",
+    description: m.jackify_nix(),
+    repo: "https://github.com/oscar370/jackify-nix",
+    badges: [NixOs],
+  },
 ];

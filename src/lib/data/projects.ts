@@ -43,7 +43,7 @@ export const projects = [
     name: "Matuda",
     description: m.matuda(),
     image: matudaImg,
-    repo: "https://github.com/oscar370/Matuda",
+    repo: "https://github.com/oscar370/matuda",
     order: 3,
     badges: [Rust, TypeScript, React, Tailwind, Tauri],
   },
@@ -66,7 +66,7 @@ export const projects = [
     badges: [TypeScript, Astro, React, Tailwind],
   },
   {
-    name: "Adwaita Lib",
+    name: "Adwaita Components React",
     description: m.adw_lib(),
     image: adwImage,
     repo: "https://github.com/oscar370/adw-components-react",

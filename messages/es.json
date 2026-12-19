@@ -13,12 +13,12 @@
   "marble_shell": "Un binario que hace compatible Marble Shell con Matugen",
   "nixos": "Mi sistema del día a día",
   "jackify_nix": "Jackify (instalador de modlists Wabbajack para Linux) empaquetado para NixOS desde el AppImage original",
-  "title_nixos": "Configuración de NixOS",
+  "title_nixos": "NixOS",
   "tools": "Herramientas",
   "projects": "Proyectos",
   "dropdown": "Contraer sección",
   "admin_products": {
-    "name": "Administrador de productos",
+    "name": "Rest API TypeScript",
     "description": "Panel de control para agregar, editar o eliminar productos. Construido con PERN"
   },
   "uptask": "Administrador de tareas y proyectos. Construido con MERN",

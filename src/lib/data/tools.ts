@@ -5,14 +5,14 @@ import { m } from "$lib/paraglide/messages";
 
 export const tools = [
   {
-    name: "Story Downloader - Facebook and Instagram",
+    name: "Story Downloader - Facebook & Instagram",
     description: m.story_downloader(),
     repo: "https://github.com/oscar370/story-downloader-facebook-and-instagram",
     demo: "https://greasyfork.org/en/scripts/507431-story-downloader-facebook-and-instagram",
     badges: [TypeScript],
   },
   {
-    name: "Marble Shell Matugen",
+    name: "Marble Shell and Matugen",
     description: m.marble_shell(),
     repo: "https://github.com/oscar370/marble-shell-matugen",
     badges: [Python],

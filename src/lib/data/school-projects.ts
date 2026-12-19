@@ -24,7 +24,7 @@ export const schoolProjects = [
     badges: [TypeScript, Next, Tailwind, Postgres, Prisma],
   },
   {
-    name: "UpTasks",
+    name: "Uptask",
     description: m.uptask(),
     image: uptaskImg,
     repo: "https://github.com/oscar370/uptaks_frontend",

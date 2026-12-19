@@ -13,17 +13,17 @@
   "marble_shell": "A binary that makes Marble Shell compatible with Matugen",
   "nixos": "My daily driver system",
   "jackify_nix": "Jackify (Wabbajack modlist installer for Linux) packaged for NixOS from the upstream AppImage",
-  "title_nixos": "NixOS Configuration",
+  "title_nixos": "NixOS",
   "tools": "Tools",
   "projects": "Projects",
   "dropdown": "Collapse section",
   "admin_products": {
-    "name": "Product Manager",
+    "name": "Rest API TypeScript",
     "description": "Control panel to add, edit, or delete products. Built with PERN"
   },
   "uptask": "Task and project manager. Built with MERN",
   "kiosco": {
-    "name": "Kiosk",
+    "name": "Quiosco",
     "description": "Order menu and dashboard to monitor orders. The control panel is located at: '/admin/orders'. It is only accessible via URL"
   },
   "school_projects": "School projects",

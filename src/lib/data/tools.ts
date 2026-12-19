@@ -4,23 +4,23 @@ import TypeScript from "$lib/components/icons/TypeScript.svelte";
 import { m } from "$lib/paraglide/messages";
 
 export const tools = [
-	{
-		name: "Story Downloader - Facebook and Instagram",
-		description: m.story_downloader(),
-		repo: "https://github.com/oscar370/story-downloader-facebook-and-instagram",
-		demo: "https://greasyfork.org/en/scripts/507431-story-downloader-facebook-and-instagram",
-		badges: [TypeScript]
-	},
-	{
-		name: "Marble Shell Matugen",
-		description: m.marble_shell(),
-		repo: "https://github.com/oscar370/marble-shell-matugen",
-		badges: [Python]
-	},
-	{
-		name: m.title_nixos(),
-		description: m.nixos(),
-		repo: "https://github.com/oscar370/nixos",
-		badges: [NixOs]
-	}
+  {
+    name: "Story Downloader - Facebook and Instagram",
+    description: m.story_downloader(),
+    repo: "https://github.com/oscar370/story-downloader-facebook-and-instagram",
+    demo: "https://greasyfork.org/en/scripts/507431-story-downloader-facebook-and-instagram",
+    badges: [TypeScript],
+  },
+  {
+    name: "Marble Shell Matugen",
+    description: m.marble_shell(),
+    repo: "https://github.com/oscar370/marble-shell-matugen",
+    badges: [Python],
+  },
+  {
+    name: m.title_nixos(),
+    description: m.nixos(),
+    repo: "https://github.com/oscar370/nixos",
+    badges: [NixOs],
+  },
 ];

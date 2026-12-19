@@ -1,30 +1,30 @@
 {
-	"$schema": "https://inlang.com/schema/inlang-message-format",
-	"profile": "Web Developer focused on efficient architectures with React, Next.js, .NET (EF), and Rust",
-	"jetcut": "Link shortener built with Next.js and Postgres",
-	"focus_block": "Extension that blocks pages based on a schedule or pomodoro to avoid distractions",
-	"finzen": "Personal finance manager, operating locally and offline with PWA technology",
-	"adw_lib": "A collection of components for React based on Adwaita (GNOME)",
-	"mclimon": "Website for a Minecraft server",
-	"matuda": "Control panel for Matugen with a service and daemon that recreates templates based on GNOME wallpapers",
-	"pywalify": "Interface for generating color palettes using Pywal",
-	"siga": "A dashboard focused on warehouse logistics management",
-	"story_downloader": "A script that allows downloading Facebook and Instagram stories with a single click",
-	"marble_shell": "A binary that makes Marble Shell compatible with Matugen",
-	"nixos": "My daily driver system",
-	"title_nixos": "NixOS Configuration",
-	"tools": "Tools",
-	"projects": "Projects",
-	"dropdown": "Collapse section",
-	"admin_products": {
-		"name": "Product Manager",
-		"description": "Control panel to add, edit, or delete products. Built with PERN"
-	},
-	"uptask": "Task and project manager. Built with MERN",
-	"kiosco": {
-		"name": "Kiosk",
-		"description": "Order menu and dashboard to monitor orders. The control panel is located at: '/admin/orders'. It is only accessible via URL"
-	},
-	"school_projects": "School projects",
-	"show_more": "Show more"
+  "$schema": "https://inlang.com/schema/inlang-message-format",
+  "profile": "Web Developer focused on efficient architectures with React, Next.js, .NET (EF), and Rust",
+  "jetcut": "Link shortener built with Next.js and Postgres",
+  "focus_block": "Extension that blocks pages based on a schedule or pomodoro to avoid distractions",
+  "finzen": "Personal finance manager, operating locally and offline with PWA technology",
+  "adw_lib": "A collection of components for React based on Adwaita (GNOME)",
+  "mclimon": "Website for a Minecraft server",
+  "matuda": "Control panel for Matugen with a service and daemon that recreates templates based on GNOME wallpapers",
+  "pywalify": "Interface for generating color palettes using Pywal",
+  "siga": "A dashboard focused on warehouse logistics management",
+  "story_downloader": "A script that allows downloading Facebook and Instagram stories with a single click",
+  "marble_shell": "A binary that makes Marble Shell compatible with Matugen",
+  "nixos": "My daily driver system",
+  "title_nixos": "NixOS Configuration",
+  "tools": "Tools",
+  "projects": "Projects",
+  "dropdown": "Collapse section",
+  "admin_products": {
+    "name": "Product Manager",
+    "description": "Control panel to add, edit, or delete products. Built with PERN"
+  },
+  "uptask": "Task and project manager. Built with MERN",
+  "kiosco": {
+    "name": "Kiosk",
+    "description": "Order menu and dashboard to monitor orders. The control panel is located at: '/admin/orders'. It is only accessible via URL"
+  },
+  "school_projects": "School projects",
+  "show_more": "Show more"
 }

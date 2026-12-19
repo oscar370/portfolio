@@ -1,30 +1,30 @@
 {
-	"$schema": "https://inlang.com/schema/inlang-message-format",
-	"profile": "Desarrollador Web enfocado en arquitecturas eficientes con React, Next.js, .NET (EF) y Rust",
-	"jetcut": "Acortador de enlaces construido con Next.js y Postgres",
-	"focus_block": "Extensión que bloquea páginas según un horario o un pomodoro para evitar distracciones",
-	"finzen": "Administrador de finanzas personales, funcionando localmente y offline con tecnología PWA",
-	"adw_lib": "Una colección de componentes para React basada en Adwaita (GNOME)",
-	"mclimon": "Sitio web para un servidor de Minecraft",
-	"matuda": "Control panel para Matugen con servicio y daemon que recrea las plantillas basado en los fondos de pantalla de GNOME",
-	"pywalify": "Interfaz para generar paletas de colores usando Pywal",
-	"siga": "Un dashboard enfocado en la gestión de logística de almacenes",
-	"story_downloader": "Un script que permite descargar historias de Facebook e Instagram con un solo clic",
-	"marble_shell": "Un binario que hace compatible Marble Shell con Matugen",
-	"nixos": "Mi sistema del día a día",
-	"title_nixos": "Configuración de NixOS",
-	"tools": "Herramientas",
-	"projects": "Proyectos",
-	"dropdown": "Contraer sección",
-	"admin_products": {
-		"name": "Administrador de productos",
-		"description": "Panel de control para agregar, editar o eliminar productos. Construido con PERN"
-	},
-	"uptask": "Administrador de tareas y proyectos. Construido con MERN",
-	"kiosco": {
-		"name": "Quiosco",
-		"description": "Menu de ordenes y dashboard para controlar las ordenes. El panel de control se encuentra en: '/admin/orders'. Solo es accesible por URL"
-	},
-	"school_projects": "Proyectos escolares",
-	"show_more": "Mostrar más"
+  "$schema": "https://inlang.com/schema/inlang-message-format",
+  "profile": "Desarrollador Web enfocado en arquitecturas eficientes con React, Next.js, .NET (EF) y Rust",
+  "jetcut": "Acortador de enlaces construido con Next.js y Postgres",
+  "focus_block": "Extensión que bloquea páginas según un horario o un pomodoro para evitar distracciones",
+  "finzen": "Administrador de finanzas personales, funcionando localmente y offline con tecnología PWA",
+  "adw_lib": "Una colección de componentes para React basada en Adwaita (GNOME)",
+  "mclimon": "Sitio web para un servidor de Minecraft",
+  "matuda": "Control panel para Matugen con servicio y daemon que recrea las plantillas basado en los fondos de pantalla de GNOME",
+  "pywalify": "Interfaz para generar paletas de colores usando Pywal",
+  "siga": "Un dashboard enfocado en la gestión de logística de almacenes",
+  "story_downloader": "Un script que permite descargar historias de Facebook e Instagram con un solo clic",
+  "marble_shell": "Un binario que hace compatible Marble Shell con Matugen",
+  "nixos": "Mi sistema del día a día",
+  "title_nixos": "Configuración de NixOS",
+  "tools": "Herramientas",
+  "projects": "Proyectos",
+  "dropdown": "Contraer sección",
+  "admin_products": {
+    "name": "Administrador de productos",
+    "description": "Panel de control para agregar, editar o eliminar productos. Construido con PERN"
+  },
+  "uptask": "Administrador de tareas y proyectos. Construido con MERN",
+  "kiosco": {
+    "name": "Quiosco",
+    "description": "Menu de ordenes y dashboard para controlar las ordenes. El panel de control se encuentra en: '/admin/orders'. Solo es accesible por URL"
+  },
+  "school_projects": "Proyectos escolares",
+  "show_more": "Mostrar más"
 }

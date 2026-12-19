@@ -41,7 +41,7 @@
         <li transition:slide={{ duration: 300, easing: quintOut, axis: "y" }}>
           <div class="card h-full bg-base-200 shadow-sm">
             <figure>
-              <img src={project.image} alt="Project" />
+              <img class="aspect-[4/3] w-full object-cover" src={project.image} alt="Project" />
             </figure>
             <div class="card-body">
               <div class="card-title justify-between text-sm font-bold">

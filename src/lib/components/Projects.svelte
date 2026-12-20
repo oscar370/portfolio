@@ -7,7 +7,7 @@
   import { projects } from "../data/projects";
   import Github from "./icons/Github.svelte";
 
-  let limit = $state(3);
+  let limit = $state(6);
   let projectsSorted = $derived(
     projects
       .slice()

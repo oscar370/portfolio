@@ -1,4 +1,5 @@
 import adwImage from "$lib/assets/projects/adw-components-react.webp";
+import chromaKitImg from "$lib/assets/projects/chroma-kit.webp";
 import finzenImg from "$lib/assets/projects/finzen.webp";
 import focusBlockImg from "$lib/assets/projects/focus-block.webp";
 import jetcutImg from "$lib/assets/projects/jetcut.webp";
@@ -7,6 +8,7 @@ import mclimonImg from "$lib/assets/projects/mclimon.webp";
 import pywalifyImg from "$lib/assets/projects/pywalify.webp";
 import sigaImg from "$lib/assets/projects/siga.webp";
 import Astro from "$lib/components/icons/Astro.svelte";
+import DaisyUI from "$lib/components/icons/DaisyUI.svelte";
 import Dexie from "$lib/components/icons/Dexie.svelte";
 import DotNet from "$lib/components/icons/DotNet.svelte";
 import Next from "$lib/components/icons/Nextjs.svelte";
@@ -15,6 +17,7 @@ import Prisma from "$lib/components/icons/Prisma.svelte";
 import Python from "$lib/components/icons/Python.svelte";
 import React from "$lib/components/icons/React.svelte";
 import Rust from "$lib/components/icons/Rust.svelte";
+import Svelte from "$lib/components/icons/Svelte.svelte";
 import Tailwind from "$lib/components/icons/Tailwind.svelte";
 import Tauri from "$lib/components/icons/Tauri.svelte";
 import TypeScript from "$lib/components/icons/TypeScript.svelte";
@@ -44,7 +47,7 @@ export const projects = [
     description: m.matuda(),
     image: matudaImg,
     repo: "https://github.com/oscar370/matuda",
-    order: 3,
+    order: 5,
     badges: [Rust, TypeScript, React, Tailwind, Tauri],
   },
   {
@@ -53,7 +56,7 @@ export const projects = [
     image: jetcutImg,
     repo: "https://github.com/oscar370/jetcut",
     demo: "https://jetcut.vercel.app",
-    order: 4,
+    order: 6,
     badges: [TypeScript, Next, Tailwind, Postgres, Prisma],
   },
   {
@@ -62,7 +65,7 @@ export const projects = [
     image: mclimonImg,
     repo: "https://github.com/oscar370/mclimon",
     demo: "https://mclimon.com/",
-    order: 5,
+    order: 4,
     badges: [TypeScript, Astro, React, Tailwind],
   },
   {
@@ -71,7 +74,7 @@ export const projects = [
     image: adwImage,
     repo: "https://github.com/oscar370/adw-components-react",
     demo: "https://adw-components-react.netlify.app/",
-    order: 6,
+    order: 7,
     badges: [TypeScript, React, Tailwind],
   },
   {
@@ -79,7 +82,7 @@ export const projects = [
     description: m.focus_block(),
     image: focusBlockImg,
     repo: "https://github.com/oscar370/focus-block",
-    order: 7,
+    order: 8,
     badges: [TypeScript, React, Tailwind],
   },
   {
@@ -87,7 +90,16 @@ export const projects = [
     description: m.pywalify(),
     image: pywalifyImg,
     repo: "https://github.com/oscar370/pywalify",
-    order: 8,
+    order: 9,
     badges: [Rust, TypeScript, Tauri, Python],
+  },
+  {
+    name: "Chroma Kit",
+    description: m.chroma_kit(),
+    image: chromaKitImg,
+    repo: "https://github.com/oscar370/chroma-kit",
+    demo: "https://chroma-kit.vercel.app/",
+    order: 3,
+    badges: [TypeScript, Svelte, Tailwind, DaisyUI],
   },
 ];

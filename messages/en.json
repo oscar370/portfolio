@@ -9,6 +9,7 @@
   "matuda": "Control panel for Matugen with a service and daemon that recreates templates based on GNOME wallpapers",
   "pywalify": "Interface for generating color palettes using Pywal",
   "siga": "A dashboard focused on warehouse logistics management",
+  "chroma_kit": "Material Design 3 theme generator from a color or an image, with export to code",
   "story_downloader": "A script that allows downloading Facebook and Instagram stories with a single click",
   "marble_shell": "A binary that makes Marble Shell compatible with Matugen",
   "nixos": "My daily driver system",
